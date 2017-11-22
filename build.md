@@ -1,5 +1,5 @@
 ```
-➜  bin docker build --help
+➜  docker build --help
 
 Usage:	docker build [OPTIONS] PATH | URL | -
 
