@@ -55,6 +55,8 @@ Options:
   -f, --filter value   Filter output based on conditions provided
       --help           Print usage
   -q, --quiet          Only display IDs
+```
+```
 ➜  docker node promote --help
 
 Usage:	docker node promote NODE [NODE...]
