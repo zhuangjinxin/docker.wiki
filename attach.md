@@ -1,5 +1,5 @@
 ```
-➜  bin docker attach --help
+➜  docker attach --help
 
 Usage:	docker attach [OPTIONS] CONTAINER
 
