@@ -1,5 +1,5 @@
 ```
-➜  bin docker commit --help
+➜  docker commit --help
 
 Usage:	docker commit [OPTIONS] CONTAINER [REPOSITORY[:TAG]]
 
