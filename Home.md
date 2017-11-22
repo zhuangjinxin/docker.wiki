@@ -1,5 +1,5 @@
 ```
-➜  bin docker --help
+➜  docker --help
 Usage: docker [OPTIONS] COMMAND [arg...]
        docker [ --help | -v | --version ]
 
